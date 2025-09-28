@@ -1,0 +1,23 @@
+[
+  {
+    "moods": ["sad", "lost"],
+    "sanskrit": "मा शुचः।",
+    "english": "Do not grieve.",
+    "source": "Bhagavad Gita 18.66",
+    "image": ""
+  },
+  {
+    "moods": ["angry", "frustrated"],
+    "sanskrit": "क्रोधाद्भवति संमोहः।",
+    "english": "From anger arises delusion.",
+    "source": "Bhagavad Gita 2.63",
+    "image": ""
+  },
+  {
+    "moods": ["confused", "anxious"],
+    "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन",
+    "english": "You have the right to perform your duty, but not to the results.",
+    "source": "Bhagavad Gita 2.47",
+    "image": ""
+  }
+]

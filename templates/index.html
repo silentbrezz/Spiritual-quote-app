@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Spiritual Quote App</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <h1>Spiritual Quote Motivator</h1>
+
+  <form method="post">
+    <label for="mood">How do you feel?</label>
+    <select name="mood" id="mood">
+      <option value="sad">Sad</option>
+      <option value="angry">Angry</option>
+      <option value="confused">Confused</option>
+      <option value="anxious">Anxious</option>
+    </select>
+    <button type="submit">Inspire Me</button>
+  </form>
+
+  {% if quote %}
+    <div class="quote-box">
+      <h2>Sanskrit</h2>
+      <p>{{ quote.sanskrit }}</p>
+
+      <h2>English</h2>
+      <p>{{ quote.english }}</p>
+
+      <p><i>{{ quote.source }}</i></p>
+    </div>
+  {% endif %}
+</body>
+</html>
